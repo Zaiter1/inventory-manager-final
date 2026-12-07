@@ -1,4 +1,5 @@
-// Miguel Zaiter - 2025-0928
+
+ // Miguel Zaiter - 2025-0928
 const express = require('express')
 const fs = require('fs')
 const path = require('path')
@@ -28,7 +29,7 @@ const contrasenaValida = 'Admin123'
 
 // POST - Iniciar sesion
 app.post('/login', (req, res) => {
-    const { usuario, contrasena } = req.body
+    const { usuario, contrasena } = req.body || {}
 
     if (
         typeof usuario !== 'string' ||
@@ -151,19 +152,19 @@ app.get('/productos/:id', (req, res) => {
     res.json(producto)
 })
 
-
 // POST - Registrar un producto
 app.post('/productos', (req, res) => {
-    const { nombre, precio, cantidad } = req.body
+    const { nombre, precio, cantidad } = req.body || {}
 
     if (!validarProducto(nombre, precio, cantidad)) {
-    return res.status(400).json({
-        mensaje: 'Datos del producto invalidos'
-    })}
+        return res.status(400).json({
+            mensaje: 'Datos del producto invalidos'
+        })
+    }
 
     const nuevoProducto = {
         id: Date.now(),
-        nombre,
+        nombre: nombre.trim(),
         precio,
         cantidad
     }
@@ -186,14 +187,15 @@ app.put('/productos/:id', (req, res) => {
         })
     }
 
-    const { nombre, precio, cantidad } = req.body
+    const { nombre, precio, cantidad } = req.body || {}
 
     if (!validarProducto(nombre, precio, cantidad)) {
-    return res.status(400).json({
-        mensaje: 'Datos del producto invalidos'
-    }) }
+        return res.status(400).json({
+            mensaje: 'Datos del producto invalidos'
+        })
+    }
 
-    producto.nombre = nombre
+    producto.nombre = nombre.trim()
     producto.precio = precio
     producto.cantidad = cantidad
 
