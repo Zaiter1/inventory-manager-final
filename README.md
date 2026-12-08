@@ -1,31 +1,40 @@
-## Autor
 
-Estudiante: Miguel Angel Zaiter Balbuena
-Matrícula: 2025-0928
-Asignatura: Programación III
-Institución: ITLA
+# Inventory Manager v1.0.0
 
-Proyecto académico desarrollado para la asignatura Programación III del Instituto Tecnológico de las Américas (ITLA).
-
-# Inventory Manager - Selenium WebDriver
-
-Sistema de gestión de inventario con pruebas funcionales automatizadas utilizando Selenium WebDriver.
+Sistema web de gestión de inventario desarrollado como proyecto final de Programación III, aplicando la metodología Scrum, Git Flow y pruebas funcionales automatizadas con Selenium WebDriver.
 
 ## Información académica
 
-- **Estudiante:** Miguel Zaiter
+- **Estudiante:** Miguel Ángel Zaiter Balbuena
 - **Matrícula:** 2025-0928
 - **Institución:** Instituto Tecnológico de las Américas (ITLA)
 - **Asignatura:** Programación III
-- **Actividad:** Tarea 4 - Pruebas automatizadas con Selenium
+- **Actividad:** Proyecto final
+- **Versión:** 1.0.0
+- **Período:** 3er cuatrimestre de 2026
 
 ## Descripción del proyecto
 
-Inventory Manager es una aplicación web que permite gestionar productos mediante operaciones CRUD, incluyendo autenticación de usuarios, registro, consulta, actualización y eliminación de productos.
+Inventory Manager es una aplicación web que permite administrar productos mediante operaciones CRUD, incorporando autenticación de usuarios, protección de rutas, validación de datos, búsqueda dinámica, estadísticas del inventario e identificación de productos con stock bajo.
 
-El objetivo de este proyecto es implementar pruebas automatizadas que permitan verificar el cumplimiento de los criterios de aceptación y rechazo definidos en las historias de usuario.
+El proyecto integra prácticas de gestión ágil de proyectos, control de versiones y aseguramiento de la calidad del software.
 
-Las pruebas fueron desarrolladas mediante código utilizando Selenium WebDriver, sin utilizar la extensión Selenium IDE.
+Las pruebas automatizadas fueron desarrolladas mediante código utilizando Selenium WebDriver, sin utilizar la extensión Selenium IDE.
+
+## Funcionalidades
+
+- Inicio y cierre de sesión.
+- Protección de rutas mediante sesiones.
+- Registro de productos.
+- Consulta de productos.
+- Actualización de productos.
+- Eliminación de productos.
+- Validación de datos en frontend y backend.
+- Búsqueda dinámica de productos.
+- Contador de productos registrados.
+- Cálculo del valor total del inventario.
+- Identificación de productos con stock bajo.
+- Persistencia de datos mediante archivos JSON.
 
 ## Tecnologías utilizadas
 
@@ -49,10 +58,11 @@ Las pruebas fueron desarrolladas mediante código utilizando Selenium WebDriver,
 
 ### Gestión del proyecto
 
+- Scrum
+- Jira
 - Git
 - GitHub
 - Git Flow
-- Jira
 - Visual Studio Code
 
 ## Requisitos previos
@@ -68,13 +78,13 @@ Las pruebas fueron desarrolladas mediante código utilizando Selenium WebDriver,
 Clonar el repositorio:
 
 ```bash
-git clone https://github.com/Zaiter1/inventory-manager-Selenium.git
+git clone https://github.com/Zaiter1/inventory-manager-final.git
 ```
 
 Acceder a la carpeta del proyecto:
 
 ```bash
-cd inventory-manager-Selenium
+cd inventory-manager-final
 ```
 
 Instalar las dependencias:
@@ -100,7 +110,111 @@ http://localhost:3000
 | Usuario | admin |
 | Contraseña | Admin123 |
 
-Estas credenciales son exclusivamente para fines académicos y de demostración.
+Estas credenciales son exclusivamente para fines académicos y de demostración. La aplicación no está diseñada para un entorno de producción.
+
+## Gestión del proyecto mediante Scrum
+
+El proyecto fue organizado mediante la metodología Scrum, utilizando Jira para gestionar el Product Backlog, las épicas, las historias de usuario, las subtareas, los sprints y la publicación de la versión final.
+
+### Resultados de Scrum
+
+| Indicador | Resultado |
+|---|---:|
+| Épicas | 3 |
+| Historias de usuario completadas | 11/11 |
+| Subtareas completadas | 22/22 |
+| Sprints completados | 2/2 |
+| Story Points completados | 29/29 |
+| Cumplimiento del trabajo estimado | 100 % |
+
+### Sprints
+
+| Sprint | Alcance | Story Points | Estado |
+|---|---|---:|---|
+| Sprint 1 | Autenticación, seguridad y operaciones CRUD | 19 | Completado |
+| Sprint 2 | Validaciones, búsqueda, estadísticas y stock bajo | 10 | Completado |
+| Total | | 29 | Completado |
+
+### Épicas
+
+| Código | Épica |
+|---|---|
+| IMF-1 | Autenticación y seguridad |
+| IMF-2 | Gestión de inventario |
+| IMF-3 | Monitoreo de inventario |
+
+## Historias de usuario en Jira
+
+Las historias de usuario incluyen sus descripciones, criterios de aceptación, subtareas y evidencias de las pruebas realizadas.
+
+| Historia | Descripción | Jira |
+|---|---|---|
+| HU-01 | Iniciar sesión | [IMF-4](https://itla-team-vslz5lyp.atlassian.net/browse/IMF-4) |
+| HU-02 | Cerrar sesión | [IMF-5](https://itla-team-vslz5lyp.atlassian.net/browse/IMF-5) |
+| HU-03 | Restringir accesos no autorizados | [IMF-6](https://itla-team-vslz5lyp.atlassian.net/browse/IMF-6) |
+| HU-04 | Registrar productos | [IMF-7](https://itla-team-vslz5lyp.atlassian.net/browse/IMF-7) |
+| HU-05 | Consultar productos | [IMF-8](https://itla-team-vslz5lyp.atlassian.net/browse/IMF-8) |
+| HU-06 | Actualizar productos | [IMF-9](https://itla-team-vslz5lyp.atlassian.net/browse/IMF-9) |
+| HU-07 | Eliminar productos | [IMF-10](https://itla-team-vslz5lyp.atlassian.net/browse/IMF-10) |
+| HU-08 | Validar datos de productos | [IMF-11](https://itla-team-vslz5lyp.atlassian.net/browse/IMF-11) |
+| HU-09 | Buscar productos | [IMF-12](https://itla-team-vslz5lyp.atlassian.net/browse/IMF-12) |
+| HU-10 | Consultar estadísticas del inventario | [IMF-13](https://itla-team-vslz5lyp.atlassian.net/browse/IMF-13) |
+| HU-11 | Identificar productos con stock bajo | [IMF-14](https://itla-team-vslz5lyp.atlassian.net/browse/IMF-14) |
+
+[Consultar todas las actividades del proyecto en Jira](https://itla-team-vslz5lyp.atlassian.net/issues/?jql=project%20%3D%20IMF)
+
+El acceso a Jira requiere iniciar sesión con una cuenta autorizada. Se enviaron invitaciones a los evaluadores correspondientes.
+
+## Metodología Git Flow
+
+El proyecto utiliza las siguientes ramas principales:
+
+- `main`: versión estable del proyecto.
+- `developer`: integración de funcionalidades.
+- `qa`: validación y pruebas de calidad.
+- `feature/*`: revisión, desarrollo y pruebas de las historias de usuario.
+
+Cada historia de usuario fue trabajada mediante una rama independiente e integrada a developer utilizando Pull Requests.
+
+El flujo de integración utilizado fue:
+
+```text
+feature → developer → qa → main
+```
+
+### Ramas de trabajo
+
+| Rama | Historia |
+|---|---|
+| feature/IMF-4-autenticacion | HU-01 |
+| feature/IMF-5-cierre-sesion | HU-02 |
+| feature/IMF-6-proteccion-rutas | HU-03 |
+| feature/IMF-7-registro-productos | HU-04 |
+| feature/IMF-8-consulta-productos | HU-05 |
+| feature/IMF-9-actualizacion-productos | HU-06 |
+| feature/IMF-10-eliminacion-productos | HU-07 |
+| feature/IMF-11-validacion-productos | HU-08 |
+| feature/IMF-12-busqueda-productos | HU-09 |
+| feature/IMF-13-estadisticas-inventario | HU-10 |
+| feature/IMF-14-stock-bajo | HU-11 |
+
+[Consultar Pull Requests](https://github.com/Zaiter1/inventory-manager-final/pulls?q=is%3Apr+is%3Aclosed)
+
+## Aseguramiento de la calidad (QA)
+
+Se realizaron pruebas funcionales manuales, pruebas automatizadas individuales y una ejecución completa de regresión en la rama QA antes de integrar la versión estable a main.
+
+Las pruebas verifican:
+
+- Criterios de aceptación.
+- Criterios de rechazo.
+- Validaciones de datos.
+- Valores límite.
+- Autenticación y protección de rutas.
+- Persistencia de datos.
+- Operaciones CRUD.
+- Búsqueda y estadísticas.
+- Identificación de stock bajo.
 
 ## Ejecutar las pruebas automatizadas
 
@@ -109,14 +223,15 @@ Para ejecutar todas las pruebas:
 ```bash
 npm test
 ```
+
 Este comando realiza automáticamente las siguientes acciones:
 
-1. Inicia el servidor de pruebas en el puerto 3001.
+1. Inicia el servidor de pruebas.
 2. Prepara los datos temporales necesarios para cada escenario.
 3. Abre Google Chrome mediante Selenium WebDriver.
 4. Ejecuta las acciones correspondientes al caso de prueba.
 5. Verifica los resultados mediante Chai.
-6. Genera una captura de pantalla por escenario.
+6. Genera evidencias mediante capturas de pantalla.
 7. Cierra el navegador y detiene el servidor de pruebas.
 8. Genera los reportes HTML y JSON mediante Mochawesome.
 
@@ -124,89 +239,61 @@ No es necesario iniciar manualmente la aplicación antes de ejecutar las pruebas
 
 Los datos utilizados durante las pruebas son independientes del archivo original productos.json.
 
-## Historias de usuario en Jira
+## Resultados de las pruebas de regresión
 
-Las historias de usuario contienen sus respectivas descripciones, criterios de aceptación, criterios de rechazo y casos de prueba principales.
-
-[Consultar todas las historias de usuario en Jira](https://itla-team-vslz5lyp.atlassian.net/issues/?filter=10001)
-
-| Historia | Descripción | Jira |
-|---|---|---|
-| HU-01 | Inicio de sesión | [IMS-1](https://itla-team-vslz5lyp.atlassian.net/browse/IMS-1) |
-| HU-02 | Registro de productos | [IMS-2](https://itla-team-vslz5lyp.atlassian.net/browse/IMS-2) |
-| HU-03 | Consulta de productos | [IMS-3](https://itla-team-vslz5lyp.atlassian.net/browse/IMS-3) |
-| HU-04 | Actualización de productos | [IMS-4](https://itla-team-vslz5lyp.atlassian.net/browse/IMS-4) |
-| HU-05 | Eliminación de productos | [IMS-5](https://itla-team-vslz5lyp.atlassian.net/browse/IMS-5) |
-
-## Casos de prueba principales
-
-
-| Código | Historia | Escenario |
-|---|---|---|
-| CP01 | HU-01 | Inicio de sesión con credenciales válidas. |
-| CP02 | HU-01 | Inicio de sesión con credenciales incorrectas. |
-| CP03 | HU-01 | Rechazar contraseña de siete caracteres. |
-| CP04 | HU-02 | Registrar producto con datos válidos. |
-| CP05 | HU-02 | Rechazar producto con precio negativo. |
-| CP06 | HU-02 | Registrar producto con precio mínimo y cantidad cero. |
-| CP07 | HU-03 | Buscar producto existente. |
-| CP08 | HU-03 | Buscar producto inexistente. |
-| CP09 | HU-03 | Identificar productos con stock bajo. |
-| CP10 | HU-04 | Actualizar producto con datos válidos. |
-| CP11 | HU-04 | Rechazar actualización con cantidad negativa. |
-| CP12 | HU-04 | Actualizar producto con precio mínimo y cantidad cero. |
-| CP13 | HU-05 | Eliminar producto confirmando la operación. |
-| CP14 | HU-05 | Cancelar eliminación y conservar el producto. |
-| CP15 | HU-05 | Eliminar el último producto del inventario. |
-
-Además de los 15 casos principales, se implementaron 27 escenarios complementarios para ampliar la cobertura de los criterios de aceptación y rechazo.
-
-## Resultados de las pruebas
-
-| Historia de usuario | Ejecutadas | Exitosas | Fallidas |
+| Suite de pruebas | Ejecutadas | Exitosas | Fallidas |
 |---|---:|---:|---:|
-| HU-01 - Inicio de sesión | 7 | 7 | 0 |
-| HU-02 - Registro de productos | 9 | 9 | 0 |
-| HU-03 - Consulta de productos | 9 | 9 | 0 |
-| HU-04 - Actualización de productos | 11 | 11 | 0 |
-| HU-05 - Eliminación de productos | 6 | 6 | 0 |
-| **Total** | **42** | **42** | **0** |
+| Autenticación y seguridad | 7 | 7 | 0 |
+| Registro de productos | 9 | 9 | 0 |
+| Consulta y monitoreo de productos | 9 | 9 | 0 |
+| Actualización de productos | 11 | 11 | 0 |
+| Eliminación de productos | 6 | 6 | 0 |
+| Validaciones adicionales | 9 | 9 | 0 |
+| **Total** | **51** | **51** | **0** |
 
-- Porcentaje de éxito: 100 %.
-- Casos principales: 15.
-- Casos complementarios: 27.
-- Capturas de pantalla generadas: 42.
+- **Porcentaje de éxito:** 100 %.
+- **Pruebas fallidas:** 0.
+- **Tiempo de ejecución:** aproximadamente 3 minutos.
+- **Fecha de ejecución:** 7 de diciembre de 2026.
 
-Estos resultados corresponden a la ejecución completa realizada el 1 de diciembre de 2026.
+Los resultados corresponden a la ejecución completa de regresión realizada antes de la publicación de la versión v1.0.0.
 
 ## Reportes de ejecución
 
-Los reportes se generan automáticamente mediante Mochawesome.
+### Reporte final de regresión
 
-- [Reporte HTML](reports/Reporte-Selenium.html)
-- [Reporte JSON](reports/Reporte-Selenium.json)
+- [Reporte HTML](reports/Reporte-Regresion-Final.html)
+- [Reporte JSON](reports/Reporte-Regresion-Final.json)
 
-Para visualizar correctamente el reporte HTML, descargar o clonar el repositorio completo y abrir localmente el archivo:
+### Reportes individuales
 
-`reports/Reporte-Selenium.html`
+| Historia | Reporte HTML | Reporte JSON |
+|---|---|---|
+| HU-01 | [HTML](reports/Reporte-HU01.html) | [JSON](reports/Reporte-HU01.json) |
+| HU-02 | [HTML](reports/Reporte-HU02.html) | [JSON](reports/Reporte-HU02.json) |
+| HU-03 | [HTML](reports/Reporte-HU03.html) | [JSON](reports/Reporte-HU03.json) |
+| HU-04 | [HTML](reports/Reporte-HU04.html) | [JSON](reports/Reporte-HU04.json) |
+| HU-05 | [HTML](reports/Reporte-HU05.html) | [JSON](reports/Reporte-HU05.json) |
+| HU-06 | [HTML](reports/Reporte-HU06.html) | [JSON](reports/Reporte-HU06.json) |
+| HU-07 | [HTML](reports/Reporte-HU07.html) | [JSON](reports/Reporte-HU07.json) |
+| HU-08 | [HTML](reports/Reporte-HU08.html) | [JSON](reports/Reporte-HU08.json) |
+| HU-09 | [HTML](reports/Reporte-HU09.html) | [JSON](reports/Reporte-HU09.json) |
+| HU-10 | [HTML](reports/Reporte-HU10.html) | [JSON](reports/Reporte-HU10.json) |
+| HU-11 | [HTML](reports/Reporte-HU11.html) | [JSON](reports/Reporte-HU11.json) |
 
-Es necesario conservar la carpeta reports/assets y la carpeta screenshots para visualizar correctamente los recursos y las evidencias del reporte.
+Para visualizar correctamente el reporte HTML, descargar o clonar el repositorio completo y abrir localmente:
+
+`reports/Reporte-Regresion-Final.html`
+
+Es necesario conservar las carpetas `reports/assets` y `screenshots` para visualizar correctamente los recursos y las evidencias del reporte.
+
+Los reportes individuales pueden incluir escenarios compartidos entre historias de usuario. El reporte final de regresión contiene las 51 pruebas automatizadas.
 
 ## Evidencias de las pruebas
 
-Las capturas de pantalla se almacenan automáticamente en la carpeta:
+Las capturas de pantalla se encuentran en la carpeta:
 
 [screenshots](screenshots/)
-
-Cada archivo se identifica mediante la historia de usuario, el código del escenario y el resultado de la prueba.
-
-Ejemplos:
-
-- HU01_CP01_PASS.png
-- HU02_CP04_PASS.png
-- HU03_CP07_PASS.png
-- HU04_CP10_PASS.png
-- HU05_CP13_PASS.png
 
 ### Ejemplo de aceptación
 
@@ -220,10 +307,16 @@ Rechazo de un producto con nombre compuesto por espacios:
 
 ![Validación de producto](screenshots/HU02_CP04B_PASS.png)
 
+### Validaciones adicionales
+
+Rechazo de una solicitud de registro sin cuerpo:
+
+![Validación del backend](screenshots/HU08_CP16_PASS.png)
+
 ## Estructura del proyecto
 
 ```text
-inventory-manager-Selenium/
+inventory-manager-final/
 ├── public/
 │   ├── index.html
 │   ├── login.html
@@ -239,11 +332,13 @@ inventory-manager-Selenium/
 │   ├── registrar.test.js
 │   ├── consultar.test.js
 │   ├── actualizar.test.js
-│   └── eliminar.test.js
+│   ├── eliminar.test.js
+│   └── validaciones.test.js
 ├── reports/
 │   ├── assets/
-│   ├── Reporte-Selenium.html
-│   └── Reporte-Selenium.json
+│   ├── Reporte-Regresion-Final.html
+│   ├── Reporte-Regresion-Final.json
+│   └── Reportes individuales
 ├── screenshots/
 ├── index.js
 ├── productos.json
@@ -252,23 +347,28 @@ inventory-manager-Selenium/
 ├── .gitignore
 └── README.md
 ```
-## Metodología Git Flow
 
-El proyecto utiliza las siguientes ramas:
+## Publicación de la versión
 
-- main: versión principal del proyecto.
-- developer: integración de funcionalidades.
-- qa: validación y pruebas.
-- feature/login: implementación de la autenticación.
-- feature/selenium-tests: implementación de las pruebas automatizadas.
+La versión v1.0.0 corresponde a la primera versión estable del proyecto final, publicada después de completar los sprints y superar las pruebas de regresión.
 
-El flujo de integración utilizado es:
+[Consultar publicación v1.0.0 en GitHub](https://github.com/Zaiter1/inventory-manager-final/releases/tag/v1.0.0)
 
-```text
-feature → developer → qa → main
-```
+## Enlaces del proyecto
+
+- [Repositorio de GitHub](https://github.com/Zaiter1/inventory-manager-final)
+- [Proyecto en Jira](https://itla-team-vslz5lyp.atlassian.net/issues/?jql=project%20%3D%20IMF)
+- [Pull Requests](https://github.com/Zaiter1/inventory-manager-final/pulls?q=is%3Apr+is%3Aclosed)
+- [Release v1.0.0](https://github.com/Zaiter1/inventory-manager-final/releases/tag/v1.0.0)
 
 ## Video demostrativo
 
 Pendiente de publicación.
 
+## Autor
+
+**Miguel Ángel Zaiter Balbuena**
+
+Matrícula: 2025-0928
+
+Proyecto académico desarrollado para la asignatura Programación III del Instituto Tecnológico de las Américas (ITLA).
